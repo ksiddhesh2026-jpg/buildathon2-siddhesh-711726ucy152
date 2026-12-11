@@ -1,3 +1,4 @@
+#Session 2: Flask app
 from flask import Flask, render_template, request, redirect
 
 app = Flask(__name__)
