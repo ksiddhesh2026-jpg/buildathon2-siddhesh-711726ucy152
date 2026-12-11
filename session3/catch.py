@@ -1,3 +1,4 @@
+#Session 3: catch the ball
 import pygame
 
 import random
